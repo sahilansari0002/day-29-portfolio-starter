@@ -1,5 +1,4 @@
-<p align="center"><strong>100 DAYS · 100 WEBSITES</strong></p>
-<h1 align="center">Day 29 · Responsive Portfolio</h1>
+<img src=".github/project-guide.svg" width="100%" alt="Day 29 · Responsive Portfolio">
 
 This repository has no source files yet. The related Day 29 project contains the working HTML template.
 
